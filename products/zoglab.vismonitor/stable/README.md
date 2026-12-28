@@ -1,0 +1,1 @@
+stable channel manifest directory
