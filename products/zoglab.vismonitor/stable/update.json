@@ -1,14 +1,14 @@
 {
   "product_id": "zoglab.vismonitor",
-  "version": "1.6.7",
+  "version": "1.6.8",
   "channel": "stable",
   "platform": "windows-x64",
-  "tag": "VISMonitor-v1.6.7",
-  "published_at": "2026-12-28T04:46:02.739759+00:00",
-  "notes": "实时监测卡片布局优化：卡片统一固定 280px 宽度，长设备名称自动换行完整显示、不截断，同行卡片等高并随换行需求自适应，标准器优先、间距清晰；程序重启后自动从数据库后台恢复最近历史数据（每设备最多 60000 条，含瞬时/1分钟/10分钟/滑动平均口径），滑动平均无需重等完整 10 分钟窗口，恢复过程与实时新数据自动合并不丢失；断电或停止采集产生的时间缺口以曲线断线显示，不插值、不补造。历史数据、设备配置与协议模板完整保留。",
-  "package_url": "https://github.com/zoglab/ZOGLAB-Releases/releases/download/VISMonitor-v1.6.7/VISMonitor-v1.6.7-win-x64.zip",
-  "package_size": 99369225,
-  "package_sha256": "a1f7478e661cbc70ae98defc88e2d7442eb12318dcd5e36a4f694401ab3b2392",
+  "tag": "VISMonitor-v1.6.8",
+  "published_at": "2026-12-28T07:01:14.311933+00:00",
+  "notes": "设备生命周期隔离与历史设备归档：单台设备的添加、删除、改名与配置修改不再影响其他设备的采集、曲线与缓存——实时监测改为按不可变设备 ID 增量更新；名称/型号/编号变更只更新配置与显示（不重连串口、不重启解析器、不清空缓存），协议或串口参数变更只作用于对应设备。删除设备时自动归档为「历史设备」：历史测量数据全部保留，可在数据列表与对比分析中查询、导出并作为标准器或被检设备；归档设备不再参与实时采集与启动自动恢复。首次启动自动把旧版本删除的孤儿历史设备补全进历史设备目录（迁移前备份配置文件、不修改数据库任何记录，缺失的型号/编号可在设备页补全）。既有数据、设备配置、协议模板与 V1.6.7 卡片布局、历史数据恢复功能完整保留。",
+  "package_url": "https://github.com/zoglab/ZOGLAB-Releases/releases/download/VISMonitor-v1.6.8/VISMonitor-v1.6.8-win-x64.zip",
+  "package_size": 99385354,
+  "package_sha256": "1693e7dce03376737b7ecedb349d83d8c80c3d56d09d86bae43c05c811f48f4e",
   "files": [
     {
       "path": "_internal/_asyncio.pyd",
@@ -116,7 +116,7 @@
     },
     {
       "path": "_internal/base_library.zip",
-      "sha256": "53ce0a99a70940e9532e92e3bd8dc4b7b7049403fa6020a723ad2a0b21ef31ba"
+      "sha256": "b48cbbaebbe3575366e30baa2708d4abb94099cbf307761f8416e65cad05950b"
     },
     {
       "path": "_internal/certifi/cacert.pem",
@@ -4880,7 +4880,7 @@
     },
     {
       "path": "_internal/VERSION",
-      "sha256": "489bae7d284e86189264ea61fb1b742b4cf09b16c8f12d4ebdf19b15aec6e5f0"
+      "sha256": "67fe5135c40739e3ded1ac7479cec5aefd82cdb27bb53fdea1b826a34bff745b"
     },
     {
       "path": "_internal/win32/win32pdh.pyd",
@@ -4900,8 +4900,8 @@
     },
     {
       "path": "VISMonitor.exe",
-      "sha256": "8072c9c506e897f774a0b7a26712d1d155cf1d97952370d2dd813472a070d0c7"
+      "sha256": "54651168696af4908eabcc22ed3a4c13b39695667baf3915ce56a42cb0d26a15"
     }
   ],
-  "signature": "cxdLRRTorig0GShjnkDOSL7Coz8uTmSuC1MKOrp6ZmtbqaMVGXKagsoXDemkGOPL92Zz0UI300Ik/tsqKkcEAw=="
+  "signature": "LBcDnCWVjb7Kd13K0QX5THixRAtOSis5OFQY/Ghh9qoglJQg8B5AVXuWS2YALfSxpT4Mxcvo8mbYIZ9klyZqAw=="
 }
