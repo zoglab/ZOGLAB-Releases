@@ -1,14 +1,14 @@
 {
   "product_id": "zoglab.vismonitor",
-  "version": "1.6.4",
+  "version": "1.6.5",
   "channel": "stable",
   "platform": "windows-x64",
-  "tag": "VISMonitor-v1.6.4",
-  "published_at": "2026-12-28T01:29:37.004847+00:00",
-  "notes": "V1.6.4 正式版自动更新（GitHub OTA）：零配置后台版本检查（启动+每24小时）、一键更新、失败自动回滚，历史数据/设备配置/协议模板/用户设置完整保留；修复更新器跨盘替换与进程存活判断缺陷。",
-  "package_url": "https://github.com/zoglab/ZOGLAB-Releases/releases/download/VISMonitor-v1.6.4/VISMonitor-v1.6.4-win-x64.zip",
-  "package_size": 99276732,
-  "package_sha256": "44648864b202b657236cb32bd66b988c151dc8b4d9934e95e42a10fc651073e6",
+  "tag": "VISMonitor-v1.6.5",
+  "published_at": "2026-12-28T02:26:23.854436+00:00",
+  "notes": "修复实时监测曲线自动跟随：长时间运行后曲线不再停止展示最新数据，重置缩放范围正确，新增跟随最新开关；统一能见度显示格式：瞬时/1分钟/10分钟值一律整数米显示（监测卡片、曲线坐标轴与悬停提示、数据列表、协议窗口、导入预览、HTML/Word 报告），底层数据精度不变。",
+  "package_url": "https://github.com/zoglab/ZOGLAB-Releases/releases/download/VISMonitor-v1.6.5/VISMonitor-v1.6.5-win-x64.zip",
+  "package_size": 99354827,
+  "package_sha256": "c8f5dee01d3931ac827d928eb94e0912f055363f85bada14eeae4831994a4cde",
   "files": [
     {
       "path": "_internal/_asyncio.pyd",
@@ -116,7 +116,7 @@
     },
     {
       "path": "_internal/base_library.zip",
-      "sha256": "05a94dbd8c88d8ea8e1e7a874c7aa3b5ba84d4a88b6e653cef4c5ae35c2468b0"
+      "sha256": "c6b332ef0902cefca96f902f0b059777bf3747b5b1248c4da4127fd79d5164ab"
     },
     {
       "path": "_internal/certifi/cacert.pem",
@@ -2405,6 +2405,10 @@
     {
       "path": "_internal/python314.dll",
       "sha256": "fde89cdb5c2d08ae65de7ef4abca1876c93ba3796002f5ac0bf7e4d4f5a94da0"
+    },
+    {
+      "path": "_internal/pywin32_system32/pywintypes314.dll",
+      "sha256": "e62808f40462f8066c8d19811cebd15467de6992b1cb48be5f5903910f5395f7"
     },
     {
       "path": "_internal/select.pyd",
@@ -4876,7 +4880,11 @@
     },
     {
       "path": "_internal/VERSION",
-      "sha256": "4f232ffa4f33d6227b6f492a7857a3fb3ea8ea0f8ab1d89fe667211326262a4a"
+      "sha256": "ac8563e035bf1f9fd867ca68a952d0e7573e8f0d9934742a318ba105bc2b1731"
+    },
+    {
+      "path": "_internal/win32/win32pdh.pyd",
+      "sha256": "cfd8e33ef60f73b77d3b5751dbd1755e337037eb6544dba5e234ec3cba503473"
     },
     {
       "path": "_internal/zlib1.dll",
@@ -4892,8 +4900,8 @@
     },
     {
       "path": "VISMonitor.exe",
-      "sha256": "b0253fbf007ab21bbaea75bd85a35a487898d8a5f84ecc701b4928c49ccb0f91"
+      "sha256": "011057aec782533f5f2a266f0fc8b9daedf07a11ae2619fedcca400c41463558"
     }
   ],
-  "signature": "5Z5ZeJZROcOvP8bFswue4z312Xs323yipODtTWdX5hG7qTOYypRgXmCVPoNN42T1/OsDeuFVNRvAvZHobVhBAg=="
+  "signature": "zGJAKvmiSfRuYWpHmGZ5QcQxCaant7xNWJvDPyfTWUHgH4KW3pDqrYjeXH8pEEvYlcRPpN88dq+B4oyqTlEFBA=="
 }
