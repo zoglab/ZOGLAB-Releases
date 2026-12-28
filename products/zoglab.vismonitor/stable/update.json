@@ -1,14 +1,14 @@
 {
   "product_id": "zoglab.vismonitor",
-  "version": "1.6.6",
+  "version": "1.6.7",
   "channel": "stable",
   "platform": "windows-x64",
-  "tag": "VISMonitor-v1.6.6",
-  "published_at": "2026-12-28T03:38:41.013034+00:00",
-  "notes": "实时监测卡片流式布局：标准器优先、左对齐自动换行、卡片区域高度随行数自适应，【标准器】标识使用统一主题绿色；侧栏新增「运行与恢复」设置：Windows 登录后自动启动（延迟约 20 秒，可取消，安装路径变化自动重建）、启动后恢复上次设备连接状态（手动断开的设备不自动重连，异常断线仍自动重连）；修复数据库写入线程双重关闭死锁。历史数据、设备配置与协议模板完整保留。",
-  "package_url": "https://github.com/zoglab/ZOGLAB-Releases/releases/download/VISMonitor-v1.6.6/VISMonitor-v1.6.6-win-x64.zip",
-  "package_size": 99362631,
-  "package_sha256": "ebaa3c1361f63e80dbfcf6831dee94053741bf11f81a330aa732b990532aa1a9",
+  "tag": "VISMonitor-v1.6.7",
+  "published_at": "2026-12-28T04:46:02.739759+00:00",
+  "notes": "实时监测卡片布局优化：卡片统一固定 280px 宽度，长设备名称自动换行完整显示、不截断，同行卡片等高并随换行需求自适应，标准器优先、间距清晰；程序重启后自动从数据库后台恢复最近历史数据（每设备最多 60000 条，含瞬时/1分钟/10分钟/滑动平均口径），滑动平均无需重等完整 10 分钟窗口，恢复过程与实时新数据自动合并不丢失；断电或停止采集产生的时间缺口以曲线断线显示，不插值、不补造。历史数据、设备配置与协议模板完整保留。",
+  "package_url": "https://github.com/zoglab/ZOGLAB-Releases/releases/download/VISMonitor-v1.6.7/VISMonitor-v1.6.7-win-x64.zip",
+  "package_size": 99369225,
+  "package_sha256": "a1f7478e661cbc70ae98defc88e2d7442eb12318dcd5e36a4f694401ab3b2392",
   "files": [
     {
       "path": "_internal/_asyncio.pyd",
@@ -116,7 +116,7 @@
     },
     {
       "path": "_internal/base_library.zip",
-      "sha256": "d2bfe405ad0394c7411401f45998bb14234a68b7c0671256f1e6541ea98afd11"
+      "sha256": "53ce0a99a70940e9532e92e3bd8dc4b7b7049403fa6020a723ad2a0b21ef31ba"
     },
     {
       "path": "_internal/certifi/cacert.pem",
@@ -4880,7 +4880,7 @@
     },
     {
       "path": "_internal/VERSION",
-      "sha256": "b86893ca7976e1901aaed1494344c901915adc4052db532713e5ef8404e763ae"
+      "sha256": "489bae7d284e86189264ea61fb1b742b4cf09b16c8f12d4ebdf19b15aec6e5f0"
     },
     {
       "path": "_internal/win32/win32pdh.pyd",
@@ -4900,8 +4900,8 @@
     },
     {
       "path": "VISMonitor.exe",
-      "sha256": "f1c37cfa0b22478a37bd78faf5c3f37f4b3188505aae7c3f184043f5483d41b1"
+      "sha256": "8072c9c506e897f774a0b7a26712d1d155cf1d97952370d2dd813472a070d0c7"
     }
   ],
-  "signature": "qOIIDguBLwi51FgB2Yzmjr+nAG+AGMo9v6bLaiYAWhPn91F+nZ4C8PXsXv3T/BdnSqjAoe9GpGi2+U7MHnsPCQ=="
+  "signature": "cxdLRRTorig0GShjnkDOSL7Coz8uTmSuC1MKOrp6ZmtbqaMVGXKagsoXDemkGOPL92Zz0UI300Ik/tsqKkcEAw=="
 }
