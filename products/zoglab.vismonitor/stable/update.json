@@ -1,14 +1,14 @@
 {
   "product_id": "zoglab.vismonitor",
-  "version": "1.6.5",
+  "version": "1.6.6",
   "channel": "stable",
   "platform": "windows-x64",
-  "tag": "VISMonitor-v1.6.5",
-  "published_at": "2026-12-28T02:26:23.854436+00:00",
-  "notes": "修复实时监测曲线自动跟随：长时间运行后曲线不再停止展示最新数据，重置缩放范围正确，新增跟随最新开关；统一能见度显示格式：瞬时/1分钟/10分钟值一律整数米显示（监测卡片、曲线坐标轴与悬停提示、数据列表、协议窗口、导入预览、HTML/Word 报告），底层数据精度不变。",
-  "package_url": "https://github.com/zoglab/ZOGLAB-Releases/releases/download/VISMonitor-v1.6.5/VISMonitor-v1.6.5-win-x64.zip",
-  "package_size": 99354827,
-  "package_sha256": "c8f5dee01d3931ac827d928eb94e0912f055363f85bada14eeae4831994a4cde",
+  "tag": "VISMonitor-v1.6.6",
+  "published_at": "2026-12-28T03:38:41.013034+00:00",
+  "notes": "实时监测卡片流式布局：标准器优先、左对齐自动换行、卡片区域高度随行数自适应，【标准器】标识使用统一主题绿色；侧栏新增「运行与恢复」设置：Windows 登录后自动启动（延迟约 20 秒，可取消，安装路径变化自动重建）、启动后恢复上次设备连接状态（手动断开的设备不自动重连，异常断线仍自动重连）；修复数据库写入线程双重关闭死锁。历史数据、设备配置与协议模板完整保留。",
+  "package_url": "https://github.com/zoglab/ZOGLAB-Releases/releases/download/VISMonitor-v1.6.6/VISMonitor-v1.6.6-win-x64.zip",
+  "package_size": 99362631,
+  "package_sha256": "ebaa3c1361f63e80dbfcf6831dee94053741bf11f81a330aa732b990532aa1a9",
   "files": [
     {
       "path": "_internal/_asyncio.pyd",
@@ -116,7 +116,7 @@
     },
     {
       "path": "_internal/base_library.zip",
-      "sha256": "c6b332ef0902cefca96f902f0b059777bf3747b5b1248c4da4127fd79d5164ab"
+      "sha256": "d2bfe405ad0394c7411401f45998bb14234a68b7c0671256f1e6541ea98afd11"
     },
     {
       "path": "_internal/certifi/cacert.pem",
@@ -4880,7 +4880,7 @@
     },
     {
       "path": "_internal/VERSION",
-      "sha256": "ac8563e035bf1f9fd867ca68a952d0e7573e8f0d9934742a318ba105bc2b1731"
+      "sha256": "b86893ca7976e1901aaed1494344c901915adc4052db532713e5ef8404e763ae"
     },
     {
       "path": "_internal/win32/win32pdh.pyd",
@@ -4900,8 +4900,8 @@
     },
     {
       "path": "VISMonitor.exe",
-      "sha256": "011057aec782533f5f2a266f0fc8b9daedf07a11ae2619fedcca400c41463558"
+      "sha256": "f1c37cfa0b22478a37bd78faf5c3f37f4b3188505aae7c3f184043f5483d41b1"
     }
   ],
-  "signature": "zGJAKvmiSfRuYWpHmGZ5QcQxCaant7xNWJvDPyfTWUHgH4KW3pDqrYjeXH8pEEvYlcRPpN88dq+B4oyqTlEFBA=="
+  "signature": "qOIIDguBLwi51FgB2Yzmjr+nAG+AGMo9v6bLaiYAWhPn91F+nZ4C8PXsXv3T/BdnSqjAoe9GpGi2+U7MHnsPCQ=="
 }
